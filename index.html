@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New England Cash Offer | Sell Your House Fast</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green: #2e7d32;
+      --green-dark: #1b5e20;
+      --green-light: #43a047;
+      --text: #222;
+      --muted: #555;
+      --bg-light: #f5f7f5;
+      --white: #fff;
+      --border: #dde3dd;
+      --radius: 8px;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ── NAV ── */
+    nav {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 0 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,.07);
+    }
+
+    .logo {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--green);
+      letter-spacing: -0.5px;
+    }
+
+    .logo span { color: var(--text); }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    nav ul a {
+      font-size: .95rem;
+      font-weight: 500;
+      color: var(--muted);
+      transition: color .2s;
+    }
+
+    nav ul a:hover { color: var(--green); }
+
+    .nav-cta {
+      background: var(--green);
+      color: var(--white) !important;
+      padding: .5rem 1.2rem;
+      border-radius: var(--radius);
+      font-weight: 600 !important;
+      transition: background .2s !important;
+    }
+
+    .nav-cta:hover { background: var(--green-dark) !important; color: var(--white) !important; }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(135deg, var(--green-dark) 0%, var(--green) 60%, #66bb6a 100%);
+      color: var(--white);
+      padding: 80px 5% 100px;
+      display: flex;
+      align-items: center;
+      gap: 4rem;
+      flex-wrap: wrap;
+    }
+
+    .hero-text { flex: 1; min-width: 280px; }
+
+    .hero-text h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 1rem;
+    }
+
+    .hero-text p {
+      font-size: 1.15rem;
+      opacity: .9;
+      margin-bottom: 1.5rem;
+      max-width: 480px;
+    }
+
+    .hero-badges {
+      display: flex;
+      gap: .75rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+
+    .badge {
+      background: rgba(255,255,255,.15);
+      border: 1px solid rgba(255,255,255,.3);
+      border-radius: 50px;
+      padding: .35rem .9rem;
+      font-size: .85rem;
+      font-weight: 600;
+    }
+
+    /* ── FORM CARD ── */
+    .form-card {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 2rem;
+      width: 380px;
+      flex-shrink: 0;
+      box-shadow: 0 20px 60px rgba(0,0,0,.25);
+    }
+
+    .form-card h2 {
+      font-size: 1.3rem;
+      color: var(--green-dark);
+      margin-bottom: 1.25rem;
+      text-align: center;
+    }
+
+    .form-card label {
+      display: block;
+      font-size: .85rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: .3rem;
+      margin-top: .9rem;
+    }
+
+    .form-card input,
+    .form-card select {
+      width: 100%;
+      padding: .65rem .9rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      font-size: 1rem;
+      outline: none;
+      transition: border-color .2s;
+    }
+
+    .form-card input:focus,
+    .form-card select:focus { border-color: var(--green); }
+
+    .form-card button {
+      width: 100%;
+      margin-top: 1.25rem;
+      padding: .85rem;
+      background: var(--green);
+      color: var(--white);
+      border: none;
+      border-radius: var(--radius);
+      font-size: 1.05rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background .2s;
+    }
+
+    .form-card button:hover { background: var(--green-dark); }
+
+    .form-note {
+      text-align: center;
+      font-size: .78rem;
+      color: var(--muted);
+      margin-top: .75rem;
+    }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      background: var(--green-dark);
+      color: var(--white);
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      padding: 1rem 5%;
+      flex-wrap: wrap;
+    }
+
+    .trust-bar div {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+      font-size: .95rem;
+      font-weight: 600;
+    }
+
+    .trust-bar .icon { font-size: 1.2rem; }
+
+    /* ── SECTIONS ── */
+    section { padding: 80px 5%; }
+
+    .section-label {
+      display: inline-block;
+      background: #e8f5e9;
+      color: var(--green);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: .3rem .8rem;
+      border-radius: 50px;
+      margin-bottom: .75rem;
+    }
+
+    h2.section-title {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 800;
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 560px;
+      margin-bottom: 3rem;
+    }
+
+    /* ── HOW IT WORKS ── */
+    .how { background: var(--bg-light); text-align: center; }
+
+    .steps {
+      display: flex;
+      gap: 2rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .step {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 2rem 1.5rem;
+      flex: 1;
+      min-width: 220px;
+      max-width: 280px;
+      box-shadow: 0 4px 20px rgba(0,0,0,.06);
+      position: relative;
+    }
+
+    .step-num {
+      width: 48px;
+      height: 48px;
+      background: var(--green);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      font-weight: 800;
+      margin: 0 auto 1rem;
+    }
+
+    .step h3 { font-size: 1.1rem; margin-bottom: .5rem; }
+    .step p { font-size: .92rem; color: var(--muted); }
+
+    /* ── BENEFITS ── */
+    .benefits { display: flex; gap: 4rem; align-items: center; flex-wrap: wrap; }
+
+    .benefits-text { flex: 1; min-width: 280px; }
+
+    .benefit-list { list-style: none; display: flex; flex-direction: column; gap: .9rem; }
+
+    .benefit-list li {
+      display: flex;
+      gap: .75rem;
+      align-items: flex-start;
+      font-size: 1rem;
+    }
+
+    .check {
+      width: 24px;
+      height: 24px;
+      background: var(--green);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-size: .75rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .compare-table {
+      flex: 1;
+      min-width: 280px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 30px rgba(0,0,0,.1);
+      font-size: .92rem;
+    }
+
+    .compare-table table { width: 100%; border-collapse: collapse; }
+
+    .compare-table th {
+      padding: .85rem 1rem;
+      text-align: center;
+      font-size: .85rem;
+      font-weight: 700;
+    }
+
+    .compare-table th:first-child { text-align: left; }
+
+    .compare-table thead tr {
+      background: var(--green);
+      color: var(--white);
+    }
+
+    .compare-table thead th:nth-child(3) { background: #555; }
+
+    .compare-table td {
+      padding: .75rem 1rem;
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .compare-table td:first-child { text-align: left; font-weight: 500; }
+
+    .compare-table tr:nth-child(even) td { background: var(--bg-light); }
+
+    .yes { color: var(--green); font-weight: 700; }
+    .no  { color: #c62828; font-weight: 700; }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials { background: var(--bg-light); text-align: center; }
+
+    .cards {
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 1.75rem;
+      flex: 1;
+      min-width: 240px;
+      max-width: 320px;
+      box-shadow: 0 4px 20px rgba(0,0,0,.06);
+      text-align: left;
+    }
+
+    .stars { color: #f9a825; font-size: 1.1rem; margin-bottom: .75rem; }
+
+    .card blockquote {
+      font-size: .93rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+      font-style: italic;
+    }
+
+    .card cite { font-size: .88rem; font-weight: 700; color: var(--text); }
+
+    /* ── ABOUT ── */
+    .about { display: flex; gap: 4rem; align-items: center; flex-wrap: wrap; }
+
+    .about-img {
+      flex: 1;
+      min-width: 260px;
+      max-width: 440px;
+      background: linear-gradient(135deg, #c8e6c9, #a5d6a7);
+      border-radius: 12px;
+      height: 340px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 5rem;
+    }
+
+    .about-text { flex: 1; min-width: 280px; }
+    .about-text p { color: var(--muted); margin-bottom: 1rem; }
+
+    .btn {
+      display: inline-block;
+      padding: .75rem 1.75rem;
+      background: var(--green);
+      color: var(--white);
+      border-radius: var(--radius);
+      font-weight: 700;
+      font-size: 1rem;
+      transition: background .2s;
+    }
+
+    .btn:hover { background: var(--green-dark); }
+
+    /* ── CTA BANNER ── */
+    .cta-banner {
+      background: linear-gradient(135deg, var(--green-dark), var(--green));
+      color: var(--white);
+      text-align: center;
+      padding: 80px 5%;
+    }
+
+    .cta-banner h2 { font-size: clamp(1.8rem, 3.5vw, 2.5rem); font-weight: 800; margin-bottom: 1rem; }
+    .cta-banner p { font-size: 1.1rem; opacity: .9; margin-bottom: 2rem; }
+
+    .btn-white {
+      display: inline-block;
+      padding: .9rem 2.5rem;
+      background: var(--white);
+      color: var(--green-dark);
+      border-radius: var(--radius);
+      font-weight: 800;
+      font-size: 1.05rem;
+      transition: opacity .2s;
+    }
+
+    .btn-white:hover { opacity: .9; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #111;
+      color: #aaa;
+      padding: 3rem 5% 2rem;
+    }
+
+    .footer-grid {
+      display: flex;
+      gap: 3rem;
+      flex-wrap: wrap;
+      margin-bottom: 2.5rem;
+    }
+
+    .footer-col { flex: 1; min-width: 180px; }
+
+    .footer-col .logo { font-size: 1.2rem; margin-bottom: .75rem; display: block; }
+
+    .footer-col p { font-size: .88rem; line-height: 1.7; }
+
+    .footer-col h4 { color: var(--white); font-size: .95rem; margin-bottom: .75rem; }
+
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: .4rem; }
+
+    .footer-col ul a { font-size: .88rem; color: #aaa; transition: color .2s; }
+    .footer-col ul a:hover { color: var(--white); }
+
+    .footer-bottom {
+      border-top: 1px solid #333;
+      padding-top: 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .5rem;
+      font-size: .82rem;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 700px) {
+      nav ul { display: none; }
+      .hero { padding: 50px 5% 60px; flex-direction: column; }
+      .form-card { width: 100%; }
+      .trust-bar { gap: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">New England <span>Cash Offer</span></div>
+    <ul>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#benefits">Benefits</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#contact" class="nav-cta">Get My Offer</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Sell Your House Fast&nbsp;for&nbsp;Cash in New England</h1>
+      <p>No repairs. No commissions. No hassle. Get a fair cash offer in 24 hours and close on your schedule.</p>
+      <div class="hero-badges">
+        <span class="badge">&#10003; No Fees</span>
+        <span class="badge">&#10003; Any Condition</span>
+        <span class="badge">&#10003; Close in 7 Days</span>
+        <span class="badge">&#10003; No Obligation</span>
+      </div>
+    </div>
+
+    <div class="form-card" id="contact">
+      <h2>Get Your Free Cash Offer</h2>
+      <label for="address">Property Address</label>
+      <input type="text" id="address" placeholder="123 Main St, Boston, MA" />
+
+      <label for="condition">Property Condition</label>
+      <select id="condition">
+        <option value="">Select condition...</option>
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Fair – needs some work</option>
+        <option>Poor – needs major repairs</option>
+      </select>
+
+      <label for="name">Your Name</label>
+      <input type="text" id="name" placeholder="John Smith" />
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" placeholder="(617) 555-0123" />
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" placeholder="john@email.com" />
+
+      <button type="button">Get My Cash Offer &rarr;</button>
+      <p class="form-note">100% free &amp; no obligation. We never share your info.</p>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <div><span class="icon">&#9733;</span> 500+ Homes Purchased</div>
+    <div><span class="icon">&#128197;</span> Close in as Few as 7 Days</div>
+    <div><span class="icon">&#128200;</span> Fair Cash Offers</div>
+    <div><span class="icon">&#127968;</span> Serving All of New England</div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="section-label">Simple Process</div>
+    <h2 class="section-title">How It Works</h2>
+    <p class="section-sub" style="margin:0 auto 3rem;">Selling your home has never been easier. Three steps and you're done.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Tell Us About Your Home</h3>
+        <p>Fill out our quick form or give us a call. We just need a few basic details about your property.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Receive a Cash Offer</h3>
+        <p>We'll evaluate your home and present you with a no-obligation cash offer within 24 hours.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Pick Your Closing Date</h3>
+        <p>Accept the offer and choose a closing date that works for you — as fast as 7 days or at your pace.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section id="benefits">
+    <div class="benefits">
+      <div class="benefits-text">
+        <div class="section-label">Why Choose Us</div>
+        <h2 class="section-title">Selling to Us vs. Listing with an Agent</h2>
+        <p class="section-sub">Skip the uncertainty and costs of the traditional home sale process.</p>
+        <ul class="benefit-list">
+          <li><span class="check">&#10003;</span><span><strong>No repairs needed</strong> — we buy homes in any condition, as-is.</span></li>
+          <li><span class="check">&#10003;</span><span><strong>Zero commissions or fees</strong> — keep more money in your pocket.</span></li>
+          <li><span class="check">&#10003;</span><span><strong>Flexible closing</strong> — close on the date you choose.</span></li>
+          <li><span class="check">&#10003;</span><span><strong>Guaranteed cash</strong> — no financing contingencies or last-minute surprises.</span></li>
+          <li><span class="check">&#10003;</span><span><strong>No showings</strong> — no strangers walking through your home.</span></li>
+        </ul>
+      </div>
+      <div class="compare-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Us</th>
+              <th>Agent</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>No commissions</td><td class="yes">&#10003;</td><td class="no">&#10007;</td></tr>
+            <tr><td>No repairs required</td><td class="yes">&#10003;</td><td class="no">&#10007;</td></tr>
+            <tr><td>Certainty of sale</td><td class="yes">&#10003;</td><td class="no">&#10007;</td></tr>
+            <tr><td>Close in 7 days</td><td class="yes">&#10003;</td><td class="no">&#10007;</td></tr>
+            <tr><td>No open houses</td><td class="yes">&#10003;</td><td class="no">&#10007;</td></tr>
+            <tr><td>No financing risk</td><td class="yes">&#10003;</td><td class="no">&#10007;</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-label">Happy Sellers</div>
+    <h2 class="section-title">What Our Clients Say</h2>
+    <p class="section-sub" style="margin:0 auto 3rem;">Real stories from real homeowners across New England.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>"They made the whole process so easy. I got an offer the next day and closed in two weeks. Couldn't be happier!"</blockquote>
+        <cite>— Sarah M., Boston, MA</cite>
+      </div>
+      <div class="card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>"I inherited a property that needed a lot of work. They bought it as-is and I didn't have to deal with a single repair."</blockquote>
+        <cite>— David R., Providence, RI</cite>
+      </div>
+      <div class="card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>"Fair offer, no games, no surprises at closing. Exactly what they promised. I'd recommend them to anyone."</blockquote>
+        <cite>— Linda K., Manchester, NH</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about">
+      <div class="about-img">&#127968;</div>
+      <div class="about-text">
+        <div class="section-label">About Us</div>
+        <h2 class="section-title">Local Buyers You Can Trust</h2>
+        <p>We are a locally owned and operated home buying company serving Massachusetts, Connecticut, Rhode Island, New Hampshire, Vermont, and Maine. We've helped hundreds of homeowners sell quickly and stress-free.</p>
+        <p>Whether you're facing foreclosure, going through a divorce, relocating, or just need to sell fast — we're here to help with a straightforward, honest process.</p>
+        <a href="#contact" class="btn">Get Your Free Offer</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <h2>Ready to Get Your Cash Offer?</h2>
+    <p>It's free, fast, and there's no obligation. Find out what your home is worth today.</p>
+    <a href="#contact" class="btn-white">Get My Free Cash Offer &rarr;</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <span class="logo">New England <span style="color:#aaa">Cash Offer</span></span>
+        <p>We buy houses fast for cash across all of New England. No fees, no repairs, no hassle.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#benefits">Benefits</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Get an Offer</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Areas We Serve</h4>
+        <ul>
+          <li><a href="#">Massachusetts</a></li>
+          <li><a href="#">Connecticut</a></li>
+          <li><a href="#">Rhode Island</a></li>
+          <li><a href="#">New Hampshire</a></li>
+          <li><a href="#">Vermont</a></li>
+          <li><a href="#">Maine</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+16175550123">(617) 555-0123</a></li>
+          <li><a href="mailto:info@newenglandcashoffer.com">info@newenglandcashoffer.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 New England Cash Offer. All rights reserved.</span>
+      <span>Privacy Policy &nbsp;|&nbsp; Terms of Service</span>
+    </div>
+  </footer>
+
+</body>
+</html>
